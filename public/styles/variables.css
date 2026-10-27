@@ -1,0 +1,30 @@
+:root{
+    /* Cores principais */
+    --primary-color: #1D1410;
+    --primary-color-transparent: #1d141039;
+    --line-color: #60471E;
+    --padding: 10rem;
+    --medium-font-color: #A87F58;
+    --active-color: #C6923D;
+    --primary-font-color: #EEE4CF;
+ 
+    
+    /* Fundos */
+    --search-bg-color: #18100D;
+    --footer-bg-color: #120d0a;
+    --card-bg-color: rgba(0, 0, 0, 0.15);
+    --card-hover-bg-color: #312015;
+ 
+    /* Textos e destaques */
+    --hover-color: #D3A754;
+    --price-color: #d69b3d;
+    --accent-color: #c28156;
+    --subtitle-color: #dedede;
+    --white-color: #ffffff;
+    --star-color: #8c827a;
+ 
+    /* Gradiente do título dos produtos */
+    --title-gradient-start: rgba(198, 146, 61, 0.28);
+    --title-gradient-middle: rgba(198, 145, 61, 0.052);
+    --title-gradient-end: rgba(96, 71, 30, 0);
+}

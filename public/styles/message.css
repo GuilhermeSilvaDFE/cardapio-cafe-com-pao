@@ -1,0 +1,62 @@
+.ms-wrapper{
+    width: min(300px, 40%);
+    top: 4rem;
+    left: min(22px, 12.5%);
+    border: none;
+    background-color: transparent;
+
+    animation-name: spawn-message;
+    animation-duration: 3s;
+    animation-fill-mode:forwards;
+
+
+    .ms-conteiner{
+        border: 2px solid #2d2920;
+        border-bottom: 4px solid #2d2920;
+        backdrop-filter: blur(4px);
+        color: #EEE4CF;
+        overflow: hidden;
+        border-radius: 8px;
+        font-size: smaller;
+        
+
+        .ms-title{
+            padding: .3rem;
+            color: #1D1410;
+            background-color: #C6923D;
+        }
+
+        .ms-p{
+            padding: .5rem;
+        }
+    }
+}
+
+/* controlar o tempo que a messagem fica parada */
+@keyframes spawn-message {
+    0%{
+        left: -300px;
+        opacity: 0;
+        top: 4rem;
+        
+    }
+
+    30%{
+        left: min(22px, 12.5%);
+        opacity: 1;
+        top: 4rem;
+    }
+
+
+    75%{
+        top: 7rem;
+        left: min(22px, 12.5%);
+        opacity: 1;
+    }
+
+    100%{
+        top: 7rem;
+        left: -300px;
+        opacity: 0;
+    }
+}
