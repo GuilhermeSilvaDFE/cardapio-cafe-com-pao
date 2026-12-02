@@ -1,0 +1,51 @@
+.btn-default{
+        background-color: #EEE4CF;
+        border-radius: 8px;
+        padding: .2rem .8rem .2rem .8rem;
+        font-size: .9rem;
+        font-weight: 590;
+        border: .5px solid #1D1410;
+        color: #1D1410;
+        cursor: pointer;
+        box-shadow: 
+            inset 0px 0px 2px 3px rgba(0, 0, 0, 0.125), 
+            0px 0px 0px 2px rgba(0, 0, 0, 0.233);
+
+        &:active{
+            box-shadow: 
+                inset 0px 0px 2px 3px rgba(0, 0, 0, 0.125), 
+                0px 0px 0px 2.5px rgba(0, 0, 0, 0.233);
+            transform: scale(.98) translateY(1px);
+        }
+
+}
+
+.btn-delete-data{
+    background-color:rgb(227, 3, 3);
+}
+
+
+.tbl-footer .btn-add-item{
+    background-color: transparent;
+    border: none;
+    margin-left: 4rem;
+    cursor: pointer;
+
+    &:hover{
+        color: #A87F58;
+    }
+}
+
+#btn-add-section{
+    background-color: transparent;
+    border: 2px solid #60471E;
+    border-radius: 8px;
+    color: #60471E;
+    cursor: pointer;
+    padding: .4rem 1.5rem .4rem 1.5rem;
+
+    &:hover{
+        color: #A87F58;
+        border: 2px solid #A87F58;
+    }
+}

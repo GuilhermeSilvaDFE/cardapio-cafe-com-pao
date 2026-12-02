@@ -1,0 +1,1 @@
+SELECT genero, count(nome) FROM mylivros

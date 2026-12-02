@@ -1,0 +1,359 @@
+@import url('https://fonts.googleapis.com/css2?family=Alexandria:wght@100..900&family=Archivo+Black&family=Golos+Text:wght@400..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Alexandria", sans-serif;
+    background: #1D1410;
+    display: grid;
+    color: #EEE4CF;
+    grid-template-columns: 1fr 1fr;
+    min-height: 100vh; 
+}
+
+#esq {
+    grid-column: 1;
+    padding: 0 40px 0 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#background{
+    grid-column: 2;
+    background-image: url(../assets/bg.png);
+    background-size: cover;
+    background-position: right;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100%;
+    grid-row: 1;
+}
+
+#modal{
+	outline: none;
+    border-radius: 9px;
+	border: 1px solid #5D462A;
+	background-color: #4B3822;
+	position: fixed;
+	top: 10%;
+	margin: 0 auto;
+	z-index: 999;
+}
+
+#fundo{
+	position: fixed;
+	background-image: url(../assets/fundo.png);
+    background-position: center;
+    background-repeat: no-repeat;
+	opacity: 50%;
+	z-index: -1;
+	inset: 0;
+}
+
+#warn p{
+	font-size: 15px;
+	color: #EEE4CF;
+    padding: 35px 55px 35px 55px;
+	text-wrap: nowrap;
+}
+
+#modal-form{
+	display: flex;
+	justify-content: center;
+	margin-bottom: 24px;
+}
+
+#modal-bt{
+	color: #281E12;
+	border: 1px solid #EEE4CF;
+	padding: 8px 12px 8px 12px;
+	background-color: #EEE4CF;
+	border-radius: 7px;
+}
+
+#modal-bt:hover{
+	color: #EEE4CF;
+	border:1px solid #EEE4CF;
+	background-color: #281E12;
+}
+
+#bck2{
+	position: absolute;
+}
+
+#header{
+    margin-bottom: 20px;
+}
+
+#title{
+    font-size: clamp(25px, 3rem, 4vw);
+    margin-bottom: 12px;
+}
+
+#exp{
+    font-size: clamp(12px, 1rem, 1.1vw);
+    padding-bottom: 8px;
+    border-bottom: solid #A87F58 1px;
+    width: 100%;
+}
+
+#botao {
+	display: flex;
+	flex-direction: column;
+	margin-top: 10px;
+	gap: 20px;
+}
+
+#botao button {
+    font-size: 32px;
+    color: #EEE4CF;
+    background: #C6923D;
+    border: none;
+    border-radius: 5px;
+    padding: 15px;
+    width: 100%;
+}
+
+#botao button:hover{
+    background: #EEE4CF;
+    color: #C6923D;
+}
+
+#botao a{
+    max-width: 20%;
+    grid-column: 1;
+    padding-bottom: 8px;
+    color: #EEE4CF;
+    text-decoration: none;
+    border-bottom: solid #A87F58 1px;
+    text-wrap: nowrap;
+}
+
+#botao a:hover{
+    color: #A87F58;
+}
+
+.iconizinho{
+    display: flex;
+    position: absolute;
+    top: 48px;
+    left: 15px;
+}
+
+.iconizinho img{
+	height:26px;
+	padding: 0;
+}
+
+.campo{
+	position: relative;
+	width: 100%;
+	padding-bottom: 20px;
+}
+
+.campo label{
+	font-size: clamp(13px, 1rem, 1.25vw);
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 8px;
+    text-wrap: nowrap;
+}
+
+#nm, #sh{
+    font-size: 18px;
+    background: #281E12;
+    border: 1px solid #c59341;
+    border-radius: 5px;
+    align-items: center;
+    padding: 25px;
+    padding-left: 50px;
+    color: #EEE4CF;
+	width: 100%;
+}
+
+#nm:focus, #sh:focus{
+    background: #EEE4CF;
+    color: #281E12;
+ }
+
+#luz{
+	grid-column: 2;
+    grid-row: 1;
+    background-image: url("../assets/luz-de-fundo.png");
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+	display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}	
+
+#logo img{
+    max-width: 100%;
+    height: auto; 
+}
+
+input::placeholder{
+    position: relative;
+    color: #A87F58;
+    opacity: 40%;
+    font-size: 18px;
+}
+
+@media (max-width: 728px){
+
+    body {
+        min-height: 0;
+        display: grid;
+        grid-template-columns: 100%;
+		min-height: 100dvh; 
+        grid-template-rows: auto 73vh auto;
+    }
+	
+	#background {
+        grid-column: 1;
+        grid-row: 1;
+		background-size: auto;
+		background-position: bottom right;
+	}
+	
+	#warn p{
+		font-size: 10px;
+		padding: 20px 40px 20px 40px;
+	}
+
+    #luz{
+		background-image: none;
+        grid-column: 1;
+        grid-row: 2;
+        justify-content: flex-start;
+	}
+
+    #logo img{
+        max-width: 275px;
+        height: 175px; 
+	}
+
+	#esq {
+        grid-column: 1;
+        grid-row: 2;
+		padding: 0 50px 0 50px;
+		justify-content: flex-end;
+	}	
+
+    #botao{
+		display: flex;
+		flex-direction: row-reverse;
+	    justify-content: center;
+		gap: 40%;
+		margin-bottom: 60px;
+    }
+	
+	#botao button {
+		font-size: 16px;
+		padding: 3px;
+		width: 30%;
+	}
+	
+	#botao a{
+		position: static;
+        font-size: 13px;
+		max-width: 30%;
+		min-width: 30%;
+		padding-bottom: 0;
+	}
+	
+	#nm, #sh{
+		padding: 12px;
+		padding-left: 50px;
+	}
+	
+	.campo label{
+		margin-top: 0;
+	}
+	
+	.iconizinho{
+		top: 37px;
+	}
+
+	.iconizinho img{
+		height: 20px;
+	}
+
+    #bck2{
+		position: relative;
+        grid-column: 1;
+        grid-row: 3;
+        background-image: url(../assets/bg.png);
+        background-position: top left;
+        background-repeat: no-repeat;
+        width: 100%;
+        height: 100%;
+	}
+	
+	@media (max-width: 518px) {
+		#esq {
+			padding: 0 25px 0 25px;
+		}	
+	}
+	
+	@media (max-height: 820px){
+		
+		#luz{
+			grid-row: 1;
+			background-image: url("../assets/luz-de-fundo.png");
+			background-position: center;
+			background-size: contain;
+			background-repeat: no-repeat;
+			justify-content: center;
+		}
+		
+		#esq {
+			justify-content: center;
+		}
+		
+		body {
+			grid-template-rows: auto 60vh auto;
+		}
+		
+		#botao {
+			margin-bottom: 0;
+		}
+	}
+	
+	@media (min-height: 840px){
+		
+		#logo img{
+			max-width: 325px;
+			height: 225px; 
+		}
+	}
+	
+	@media (min-height: 874px){
+		
+		#logo img{
+			max-width: 350px;
+			height: 250px; 
+		}
+	}
+		
+	@media (min-height: 1020px){
+		
+		#logo img{
+			max-width: 500px;
+			height: 350px; 
+		}
+	
+		#botao {
+			margin-bottom: 90px;
+		}
+	}
+}
+
+

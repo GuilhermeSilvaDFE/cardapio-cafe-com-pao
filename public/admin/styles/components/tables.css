@@ -1,0 +1,173 @@
+.table{
+    margin-bottom: 4rem;
+    font-family: "Alegreya Sans", sans-serif;
+    border-radius: 8px;
+    border: 1px solid #C6923D;
+    font-size: medium;
+    overflow: hidden;
+    font-weight: 430;
+
+    .tbl-body .tbl-rows{
+        font-size: 1.5rem;
+
+       
+
+        .celulas{
+            &:hover{
+                box-shadow: inset 0px 0px 0px 1px #EEE4CF;
+            
+            }
+
+            &:focus{
+                background-color: #60471E;
+                outline: none;
+                box-shadow: none;
+                
+            }
+
+            
+
+            
+        }
+        
+    }
+
+    .wrapper-header-body{
+        overflow-x: auto;
+
+        .tbl-body, .tbl-header{
+            width: max(600px, 100%);
+
+        }
+    }
+    .tbl-rows{
+        display: flex;
+        justify-content: space-between;
+
+        .celulas{
+            width: calc(100% / 3);
+            flex:1;
+            padding: .5rem .8rem .5rem .8rem;
+            border: 1.5px solid #C6923D;
+
+           
+           
+            
+        }
+
+        .column-price{
+            color: #D4A654;
+        }
+        .column-description{
+            color:#A87F58;
+        }
+
+    
+            
+
+        
+        .btn-delete-row{
+            visibility: hidden;
+            width: 1.5rem;
+            position: absolute;
+            left: 80%;
+            translate: 0px 1rem;
+            border-radius: 100%;
+            border: none;
+            background-color: transparent;
+            cursor: pointer;
+            box-sizing:content-box;
+            padding: .2rem;
+
+            transition-property: rotate;
+            transition-duration: .2s;
+            transition-delay:.1s;
+        
+        
+            &:active{
+                scale: .8;
+                rotate: -45deg;
+                border-right: 1.2px solid rgb(255, 255, 255);
+               
+            }
+
+            .icon-trash{
+                display: block;
+                filter: saturate(.8);
+                width: 100%;
+                
+            }
+
+            
+        }
+
+       
+        &:hover{
+            .btn-delete-row{
+                visibility: visible;
+                
+            }
+        }
+
+        
+
+        
+    }
+
+    .tbl-conteiner-actions{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: .5rem;
+    }
+  
+
+    .tbl-title .tbl-name{
+    
+        border: none;
+        background-color: transparent;
+        font-family: inherit;
+        font-size:2.2rem;
+        font-weight: bold;
+        color:#1D1410;
+        border-bottom: 2px solid #A87F58;
+        outline: none;
+        padding: .2rem;
+        width: max(10px, 45%);
+        
+        
+        
+
+        &:focus{
+            background-color: #60471e19;
+            border-radius: 8px 8px 8px 8px;
+        }
+
+
+
+        &::placeholder{
+            color: #A87F58;
+            font-style: italic;
+        }
+      
+        
+    }
+
+    .tbl-footer, .tbl-title{
+        padding: .5rem .8rem .5rem .8rem;
+        background-color: #C6923D;
+        color: #1D1410;
+    }
+
+    .tbl-header{
+        color: #C6923D;
+        background-color: #c6913d49;
+
+        & .celulas{
+            color:  #C6923D;
+        }
+    }
+
+   
+}
+

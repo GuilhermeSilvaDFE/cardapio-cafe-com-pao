@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&family=Alexandria:wght@100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+@import './variables.css';
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Alexandria", sans-serif;
+    background-color: var(--primary-color);
+    color: var(--primary-font-color);
+    height: 100dvh;
+
+    &::selection{
+        background-color:#8c6528;
+    }
+ 
+}
+
+
+
+.header{
+    height: 20dvh;
+
+    background-image: url('../assets/background.png');
+    background-position: center;
+    background-size: cover;
+
+
+
+}
+.wrapper-navbar{
+    width: 100dvw;
+    padding: .3rem 0 .3rem 0;
+    background-color: var(--primary-color-transparent);
+    position: fixed;
+    backdrop-filter:blur(1px);
+    box-shadow:inset 0px -1px 2px 0px #eee4cf82;
+    
+    
+
+    .navbar{
+        font-size: max(.8rem, 1.5dvw);
+        
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        .wrapper-logo{
+
+            display: flex;
+            align-items: center;
+
+            .title{
+                font-size: inherit;
+            }
+            img{
+                width: 3rem;
+                display: block;
+            }
+        }
+            
+
+        .wrapper-links{
+            display: flex;
+            place-items: center;
+
+            .links{
+                color: var(--primary-font-color);
+                text-decoration: none;
+                border-bottom: 1px solid var(--line-color);
+                text-wrap:nowrap;
+
+                &:first-of-type{
+                    margin-right: 1rem;
+                    
+                }
+                &:last-of-type{
+                    margin-left: 1rem;
+                    
+                }
+                
+            }
+
+            
+        }
+
+    }
+}
+
+
+.main, .navbar{
+    margin-left: auto;
+    margin-right: auto;
+    width: max(396px, 75%);
+    
+   
+}
+
+.main{
+    padding-bottom: 4rem;
+}
+
+.line{
+    margin-top: 8rem;
+    margin-bottom: 3rem;
+    border: 1.5px solid #60471E;
+}
+
+
+
